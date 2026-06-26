@@ -1,0 +1,48 @@
+# Logs and debug files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies and build outputs
+node_modules/
+dist/
+dist-ssr/
+.eslintcache
+
+# Python environment and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Configuration and environment variables
+.env
+.env*.local
+
+# Editor & System Files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Local scratch/test scripts
+scratch/
+verify_websocket.py
+test_astream.py
+implementation_walkthrough.txt
+
+# Markdown files
+*.md
+
